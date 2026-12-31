@@ -1,0 +1,32 @@
+# Hi, I'm Veeresh Bhankapure
+
+**Entry-level Data Analyst in Bengaluru, India.** I use SQL, Python, Excel and Power BI to clean data, find patterns and explain what they mean for the business.
+
+[Portfolio](https://veeresh-sb.github.io/portfolio/) · [Resume](https://veeresh-sb.github.io/portfolio/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/veeresh-bhankapure/) · [Email](mailto:veereshveereshsb564@gmail.com)
+
+## Data projects
+
+**Superstore Sales Performance Dashboard** · Excel, Power Query, Power BI, DAX  
+Analyzed 9,994 retail order lines to find where profit is lost. Average profit turns negative at discounts of 30% and above, and Tables are the biggest loss-making sub-category (−17,725).
+
+**E-Commerce Sales & Delivery Analysis** · MySQL, SQL, Python  
+Loaded around 100K Olist orders across 7 related tables, then used CTEs and window functions to study revenue growth, repeat customers and late deliveries.
+
+**HR Employee Attrition Analysis** · Python, Pandas, Matplotlib, Seaborn  
+Explored 1,470 employee records to compare attrition by overtime, job role, income, tenure and job satisfaction.
+
+## Skills
+
+| Area | Tools |
+|---|---|
+| Querying | SQL (joins, CTEs, window functions), MySQL |
+| Analysis | Python, Pandas, NumPy, Excel (pivot tables) |
+| Reporting | Power BI (DAX, Power Query), Matplotlib, Seaborn |
+
+## Background
+
+- Master of Computer Applications (MCA), New Horizon College of Engineering, 2025
+- Full Stack Development Intern, Dotch Endeavors: designed MySQL tables and wrote SQL queries for a leave tracking system
+- Presented research on predictive auto-scaling with LSTM and Kubernetes at ICOECA 2025
+
+**I'm open to Data Analyst and MIS / Reporting Analyst roles in Bengaluru and across India.**
