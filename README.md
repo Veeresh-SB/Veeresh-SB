@@ -6,7 +6,7 @@
 
 ## Data projects
 
-**Superstore Sales Performance Dashboard** · Excel, Power Query, Power BI, DAX  
+**[Superstore Sales & Profit Analysis](https://github.com/Veeresh-SB/superstore-sales-analysis)** · Python, Pandas, Matplotlib  
 Analyzed 9,994 retail order lines to find where profit is lost. Average profit turns negative at discounts of 30% and above, and Tables are the biggest loss-making sub-category (−17,725).
 
 **E-Commerce Sales & Delivery Analysis** · MySQL, SQL, Python  
