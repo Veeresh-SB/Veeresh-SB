@@ -25,8 +25,9 @@ Using Python and Pandas to explore which factors are linked to attrition in the 
 
 ## Background
 
-- Master of Computer Applications (MCA), New Horizon College of Engineering, 2025
-- Full Stack Development Intern, Dotch Endeavors: designed MySQL tables and wrote SQL queries for a leave tracking system
+- Master of Computer Applications (MCA), New Horizon College of Engineering, 2023–2025
+- Full Stack Development Intern, Dotch Endeavors (Apr–Jul 2025): built PHP and MySQL features and optimized SQL queries for a leave tracking system
+- Software Testing Specialist (Intern), Tripillar Solutions (Oct–Dec 2024): validated database records and ran manual test cases
 - Presented research on predictive auto-scaling with LSTM and Kubernetes at ICOECA 2025
 
 **I'm open to Data Analyst and MIS / Reporting Analyst roles in Bengaluru and across India.**
